@@ -1,5 +1,5 @@
 name: "depfence Supply-Chain Auditor"
-description: "Audit npm/pnpm dependencies for newly added postinstall scripts, network calls, child_process, fs writes, eval & native binaries."
+description: "Audit npm/pnpm dependencies for postinstall scripts, network calls, child_process, fs writes, eval & native binaries."
 author: "musbabaff"
 branding:
   icon: "shield"
