@@ -31,4 +31,4 @@ runs:
         if [ -n "${{ inputs.output }}" ]; then
           ARGS+=(--output "${{ inputs.output }}")
         fi
-        npx --yes depfence "${ARGS[@]}"
+        npx --yes @musbabaff/depfence "${ARGS[@]}"

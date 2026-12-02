@@ -3,6 +3,8 @@
 </p>
 
 <p align="center">
+  <a href="https://www.npmjs.com/package/@musbabaff/depfence"><img src="https://img.shields.io/npm/v/%40musbabaff%2Fdepfence.svg" alt="npm version" /></a>
+  <a href="https://www.npmjs.com/package/@musbabaff/depfence"><img src="https://img.shields.io/npm/dm/%40musbabaff%2Fdepfence.svg" alt="npm downloads" /></a>
   <a href="https://github.com/musbabaff/depfence/actions/workflows/ci.yml"><img src="https://github.com/musbabaff/depfence/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg" alt="Node >= 20" />
@@ -38,16 +40,16 @@ Dependabot and Renovate tell you `tiny-math` bumped from `1.0.0` to `1.0.1` — 
 
 ```bash
 # Diff two versions of ANY npm package directly from the registry (zero install needed!)
-npx depfence diff-npm chalk 4.1.2 5.3.0 --format markdown
+npx @musbabaff/depfence diff-npm chalk 4.1.2 5.3.0 --format markdown
 
 # Audit your local node_modules and fail CI on critical findings
-npx depfence audit . --fail-on critical
+npx @musbabaff/depfence audit . --fail-on critical
 
 # Export SARIF 2.1.0 for GitHub Code Scanning Alerts
-npx depfence audit . --format sarif --output depfence.sarif
+npx @musbabaff/depfence audit . --format sarif --output depfence.sarif
 
 # Diff two local directories (great for vendored packages or tarballs)
-npx depfence diff ./old-pkg ./new-pkg --fail-on-escalation
+npx @musbabaff/depfence diff ./old-pkg ./new-pkg --fail-on-escalation
 ```
 
 ---
@@ -92,7 +94,7 @@ flowchart LR
 ## Programmatic SDK
 
 ```ts
-import { analyzePackageDir, analyzeNpmVersion, diffPackageReports, formatDiffMarkdown } from "depfence";
+import { analyzePackageDir, analyzeNpmVersion, diffPackageReports, formatDiffMarkdown } from "@musbabaff/depfence";
 
 const v1 = await analyzeNpmVersion("left-pad", "1.2.0");
 const v2 = await analyzeNpmVersion("left-pad", "1.3.0");

@@ -1,5 +1,5 @@
 {
-  "name": "depfence",
+  "name": "@musbabaff/depfence",
   "version": "0.1.0",
   "description": "Zero-dependency supply-chain capability diff & package permission auditor for npm & pnpm — catch newly added postinstall scripts, network calls, fs writes, child_process, env reads, eval & native binaries before merging.",
   "keywords": [
