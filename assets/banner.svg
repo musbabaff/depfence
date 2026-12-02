@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-label="depfence — Supply-chain capability diff & package permission auditor">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#170b0a"/>
+      <stop offset="50%" stop-color="#1c1112"/>
+      <stop offset="100%" stop-color="#0f141e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="50%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="240" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="238" rx="17" fill="none" stroke="#3b1d20" stroke-width="2"/>
+  <g transform="translate(68,62)">
+    <rect x="4" y="6" width="112" height="104" rx="14" fill="#261416" stroke="url(#accent)" stroke-width="3.5"/>
+    <line x1="34" y1="28" x2="34" y2="88" stroke="#fb923c" stroke-width="4" stroke-linecap="round"/>
+    <line x1="60" y1="28" x2="60" y2="88" stroke="#f43f5e" stroke-width="4" stroke-linecap="round"/>
+    <line x1="86" y1="28" x2="86" y2="88" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
+    <line x1="20" y1="46" x2="100" y2="46" stroke="#94a3b8" stroke-width="2.5"/>
+    <line x1="20" y1="70" x2="100" y2="70" stroke="#94a3b8" stroke-width="2.5"/>
+  </g>
+  <text x="224" y="114" fill="#f8fafc" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.5">depfence</text>
+  <text x="226" y="152" fill="#cbd5e1" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="21" font-weight="500">Supply-chain capability diff &amp; permission auditor for npm &amp; pnpm</text>
+  <g transform="translate(226,174)">
+    <rect x="0" y="0" width="150" height="28" rx="14" fill="#291618" stroke="#52262a"/>
+    <text x="75" y="19" text-anchor="middle" fill="#fb923c" font-family="ui-monospace,monospace" font-size="13">Capability Diff</text>
+    <rect x="162" y="0" width="144" height="28" rx="14" fill="#291618" stroke="#52262a"/>
+    <text x="234" y="19" text-anchor="middle" fill="#f43f5e" font-family="ui-monospace,monospace" font-size="13">SARIF 2.1.0</text>
+    <rect x="318" y="0" width="150" height="28" rx="14" fill="#291618" stroke="#52262a"/>
+    <text x="393" y="19" text-anchor="middle" fill="#facc15" font-family="ui-monospace,monospace" font-size="13">GitHub Action</text>
+    <rect x="480" y="0" width="146" height="28" rx="14" fill="#291618" stroke="#52262a"/>
+    <text x="553" y="19" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace,monospace" font-size="13">0 Runtime Deps</text>
+  </g>
+</svg>

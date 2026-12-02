@@ -1,0 +1,17 @@
+name: Detector / Rule Request
+description: Propose a new capability detector, obfuscation heuristic, or lockfile parser.
+labels: ["detector-request", "good first issue", "help wanted"]
+body:
+  - type: input
+    id: detector
+    attributes:
+      label: Capability or Ecosystem Target
+      placeholder: "e.g. Deno/Bun APIs, Python wheel diff, yarn.lock parser"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Signal & example pattern
+    validations:
+      required: true

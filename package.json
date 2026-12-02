@@ -1,0 +1,64 @@
+{
+  "name": "depfence",
+  "version": "0.1.0",
+  "description": "Zero-dependency supply-chain capability diff & package permission auditor for npm & pnpm — catch newly added postinstall scripts, network calls, fs writes, child_process, env reads, eval & native binaries before merging.",
+  "keywords": [
+    "supply-chain-security",
+    "security",
+    "npm",
+    "pnpm",
+    "static-analysis",
+    "github-action",
+    "sarif",
+    "devsecops",
+    "appsec",
+    "dependencies",
+    "cli",
+    "zero-dependencies"
+  ],
+  "homepage": "https://github.com/musbabaff/depfence#readme",
+  "bugs": {
+    "url": "https://github.com/musbabaff/depfence/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musbabaff/depfence.git"
+  },
+  "license": "MIT",
+  "author": "musbabaff",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "depfence": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "action.yml",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "clean": "node -e \"const fs=require('node:fs');fs.rmSync('dist',{recursive:true,force:true});fs.rmSync('dist-test',{recursive:true,force:true})\"",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "test": "pnpm build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js",
+    "verify": "pnpm typecheck && pnpm test",
+    "prepublishOnly": "pnpm clean && pnpm verify"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.3"
+  }
+}

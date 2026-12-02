@@ -1,0 +1,10 @@
+name: Feature Request
+description: Propose a new output format, CI integration, or CLI command.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed feature
+    validations:
+      required: true

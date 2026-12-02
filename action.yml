@@ -1,0 +1,34 @@
+name: "depfence Supply-Chain Auditor"
+description: "Audit npm/pnpm dependencies for newly added postinstall scripts, network calls, child_process, fs writes, eval & native binaries."
+author: "musbabaff"
+branding:
+  icon: "shield"
+  color: "orange"
+inputs:
+  directory:
+    description: "Project directory containing node_modules to audit"
+    required: false
+    default: "."
+  fail-on:
+    description: "Risk threshold that fails the workflow (low, medium, high, critical)"
+    required: false
+    default: "critical"
+  format:
+    description: "Output format (text, json, sarif)"
+    required: false
+    default: "text"
+  output:
+    description: "Optional file path to write the report (e.g. depfence.sarif)"
+    required: false
+    default: ""
+runs:
+  using: "composite"
+  steps:
+    - name: Run depfence audit
+      shell: bash
+      run: |
+        ARGS=(audit "${{ inputs.directory }}" --fail-on "${{ inputs.fail-on }}" --format "${{ inputs.format }}")
+        if [ -n "${{ inputs.output }}" ]; then
+          ARGS+=(--output "${{ inputs.output }}")
+        fi
+        npx --yes depfence "${ARGS[@]}"

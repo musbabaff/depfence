@@ -1,0 +1,10 @@
+name: Bug Report
+description: Report a false positive, false negative, or tarball extraction issue.
+labels: ["bug", "status: needs-triage"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug and minimal reproduction
+    validations:
+      required: true
