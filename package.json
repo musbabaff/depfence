@@ -36,7 +36,7 @@
     }
   },
   "bin": {
-    "depfence": "./dist/cli.js"
+    "depfence": "dist/cli.js"
   },
   "files": [
     "dist",
